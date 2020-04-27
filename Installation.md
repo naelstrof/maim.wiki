@@ -14,7 +14,7 @@ The preferred method to install maim is through your package manager. Note that 
 
 ## Installing from Source
 
-If you would like to install from source, you will need CMake, git, libXrander, libXfixes, libGLM, libJpeg, and libXcomposite, as well as the deps in [slop](https://github.com/naelstrof/slop)
+If you would like to install from source, you will need CMake, git, libXrandr, libXfixes, libGLM, libJpeg, and libXcomposite, as well as the deps in [slop](https://github.com/naelstrof/slop)
 
 ### Ubuntu
 
